@@ -1,0 +1,10 @@
+[
+  {
+    "title": "탱크 미로 전투",
+    "icon": "🛡️",
+    "description": "적 탱크 9대를 물리치고 탱크를 업그레이드하세요.",
+    "path": "games/tank-maze/",
+    "version": "1.0.0",
+    "updated": "2026-12-13"
+  }
+]
